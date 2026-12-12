@@ -1,0 +1,13 @@
+{
+  "username": "standard_user",
+  "password": "secret_sauce",
+  "invalidpassword": "Karachi",
+  "invaliderrormessage": "Epic sadface: Username and password do not match any user in this service",
+  "url": "https://www.saucedemo.com",
+  "producttext": "Products",
+  "orderconfirmationtext": "Thank you for your order!",
+  "firstname": "Amna",
+  "lastname": "Saeed",
+  "zipcode": "12345",
+  "orderNumber": "SauceCard #31337"
+}
